@@ -1,9 +1,11 @@
 [Unit]
-Description=Nvidia Script
+Description=Disable discrete NVIDIA GPU via acpi_call
+After=multi-user.target
 
 [Service]
-Type=simple
-ExecStart=/bin/bash /usr/bin/StopNvidiaInArch.sh
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/env bash /usr/bin/StopNvidiaInArch.sh
 
 [Install]
 WantedBy=multi-user.target
