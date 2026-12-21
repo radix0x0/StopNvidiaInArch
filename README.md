@@ -1,3 +1,11 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="StopNvidiaInArch" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</div>
+
 # StopNvidiaInArch
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
@@ -6,6 +14,13 @@
 Disable discrete NVIDIA GPUs on Arch Linux and Manjaro laptops via `acpi_call` and a `systemd` oneshot service to extend battery life, reduce heat, and eliminate hybrid-graphics boot hangs.
 
 ---
+
+
+## Service Install & Verification Preview
+
+<p align="center">
+  <img src="./assets/demo-preview.svg" alt="StopNvidiaInArch — Service Install & Verification Preview" width="100%">
+</p>
 
 ## Why Hybrid Graphics Need `acpi_call`
 
