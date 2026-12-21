@@ -19,7 +19,7 @@ Disable discrete NVIDIA GPUs on Arch Linux and Manjaro laptops via `acpi_call` a
 ## Service Install & Verification Preview
 
 <p align="center">
-  <img src="./assets/demo-preview.svg" alt="StopNvidiaInArch — Service Install & Verification Preview" width="100%">
+  <img src="./assets/demo-preview.svg" alt="StopNvidiaInArch - Service Install & Verification Preview" width="100%">
 </p>
 
 ## Why Hybrid Graphics Need `acpi_call`
@@ -76,14 +76,14 @@ Expected status output:
 
 ## Repository Layout
 
-- [scripts/DisableNvidia.sh](scripts/DisableNvidia.sh) — Installer that deploys the script and enables the systemd service
-- [scripts/StopNvidiaInArch.sh](scripts/StopNvidiaInArch.sh) — Hardened ACPI power-off script executed at boot
-- [systemd/StopNvidiaInArch.service](systemd/StopNvidiaInArch.service) — `systemd` oneshot unit configuration
-- [images/systemctlstatus.png](images/systemctlstatus.png) — Reference `systemctl status` output
+- [scripts/DisableNvidia.sh](scripts/DisableNvidia.sh) - Installer that deploys the script and enables the systemd service
+- [scripts/StopNvidiaInArch.sh](scripts/StopNvidiaInArch.sh) - Hardened ACPI power-off script executed at boot
+- [systemd/StopNvidiaInArch.service](systemd/StopNvidiaInArch.service) - `systemd` oneshot unit configuration
+- [images/systemctlstatus.png](images/systemctlstatus.png) - Reference `systemctl status` output
 
 ---
 
 ## Contributing & License
 
 - See [Contributing.md](Contributing.md) for contribution guidelines.
-- Licensed under the GNU General Public License v3.0 — see [LICENSE](LICENSE).
+- Licensed under the GNU General Public License v3.0 - see [LICENSE](LICENSE).
