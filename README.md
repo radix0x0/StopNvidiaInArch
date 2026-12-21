@@ -9,7 +9,7 @@
 # StopNvidiaInArch
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![CI](https://github.com/radix007/StopNvidiaInArch/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![CI](https://github.com/radix0x0/StopNvidiaInArch/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 
 Disable discrete NVIDIA GPUs on Arch Linux and Manjaro laptops via `acpi_call` and a `systemd` oneshot service to extend battery life, reduce heat, and eliminate hybrid-graphics boot hangs.
 
